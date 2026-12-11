@@ -7,6 +7,9 @@
 - [01 时间戳、日历算法与整秒刷新](linux/01-time-and-clock.md)
 - [02 DRM/KMS 显示管线与 HDMI 自动识别](linux/02-drm-kms-display.md)
 
+- [03 HDMI 的 EDID、DDC 与模式资源管理](linux/03-hdmi-edid-mode-discovery.md)
+- [04 Framebuffer、KMS 双缓冲与三维动画](linux/04-framebuffer-and-3d-rendering.md)
+
 ## 记笔记的规则
 
 - 从问题和原理出发，再连接到实际代码。
