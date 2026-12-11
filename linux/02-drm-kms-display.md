@@ -5,6 +5,8 @@
 
 ## 1. 先分清控制流和像素流
 
+![树莓派 DRM/KMS 控制流和像素数据流](img/03-drm-pipeline.svg)
+
 ```mermaid
 flowchart TD
   subgraph CTL[控制流：配置显示]
@@ -125,6 +127,8 @@ if (res != nullptr) {
 - [Raspberry Pi OS documentation](https://www.raspberrypi.com/documentation/computers/os.html)
 
 ## 8. 重要设计原则：硬件无关（Hardware Independence）
+
+![硬件无关设计的业务层、统一接口层与后端](img/04-hardware-abstraction.svg)
 
 硬件无关不是完全不需要了解硬件，而是**把业务逻辑与具体硬件的差异解耦**。程序不假定某块硬件一定拥有几个接口、使用何种编号、支持哪种模式，而是在运行时查询真实能力并据此工作。
 
