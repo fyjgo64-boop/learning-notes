@@ -13,6 +13,8 @@ Linux 的 `clock_gettime(CLOCK_REALTIME, &ts)` 可以读取当前系统墙上时
 
 ## 2. 自己推导年月日
 
+![时间戳拆分图：完整天数与剩余秒](img/01-timestamp.svg)
+
 ```cpp
 int totalDays = tsec / 86400;
 int remainSec = tsec % 86400;
@@ -57,6 +59,8 @@ int second = remainSec % 60;
 不需要在日历循环中反复计算。分和秒的范围都为 0～59。
 
 ## 5. 刷新时钟而不是自行累加时间
+
+![相对等待与绝对整秒刷新时间线](img/02-refresh.svg)
 
 每次循环重新读取 `CLOCK_REALTIME`，因此真实时间由系统提供。相对 `sleep(1)` 会把本轮计算、输出耗时加到下一次唤醒时间；长期看刷新相位会偏移，但系统读出的时间仍正确。
 
