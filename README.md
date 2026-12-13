@@ -32,3 +32,8 @@
 ## 神经网络 · 手算复习
 
 - [01 把自己当成机器：神经网络的信息怎么走](neural-networks/01-information-flow.md)
+
+
+## 8086 汇编与接口
+
+- [8086：从按键到屏幕回显](assembly/01-8086-dos-console.md)：DOS 调用、压栈返回、寄存器分工、显存与 I/O 端口。
