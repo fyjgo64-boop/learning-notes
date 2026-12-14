@@ -37,3 +37,8 @@
 ## 8086 汇编与接口
 
 - [8086：从按键到屏幕回显](assembly/01-8086-dos-console.md)：DOS 调用、压栈返回、寄存器分工、显存与 I/O 端口。
+
+
+## 微波技术
+
+- [矩形波导截止与 HFSS 对照](microwave/01-waveguide-cutoff.md)：TE₁₀ 横截面、5/10 GHz 对照、圆波导模式与网格验证。
