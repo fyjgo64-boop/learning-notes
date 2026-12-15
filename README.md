@@ -42,3 +42,8 @@
 ## 微波技术
 
 - [矩形波导截止与 HFSS 对照](microwave/01-waveguide-cutoff.md)：TE₁₀ 横截面、5/10 GHz 对照、圆波导模式与网格验证。
+- [史密斯圆图与二螺钉调配](microwave/02-two-screw-smith-chart.md)：归一化导纳、辅助圆极坐标推导、90° 走线与完整手算。
+
+## 数字信号处理
+
+- [FIR 抽头、延迟与乘加](dsp/01-fir-taps.md)：用三抽头滑动平均读懂流图。
