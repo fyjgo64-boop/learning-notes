@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="295" viewBox="0 0 760 295" role="img"><rect width="100%" height="100%" rx="16" fill="#f2f6fa"/><style>text{font-family:'Microsoft YaHei','Noto Sans CJK SC',sans-serif;fill:#18283d}.label{font-size:16px}.sub{font-size:14px}.heading{font-size:23px;font-weight:700}</style><defs><marker id="arr" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L8 4L0 8Z" fill="context-stroke"/></marker></defs><title>三抽头 FIR 流图</title><text class="heading" x="31" y="40">三抽头 FIR：先取样，再乘权，最后相加</text>
+<g fill="none" stroke="#395c80" stroke-width="2">
+<path d="M41 96H163 M219 96H371 M427 96H568" marker-end="url(#arr)"/>
+<path d="M100 96V155 M310 96V155 M518 96V155" marker-end="url(#arr)"/>
+<path d="M100 190V223H596 M310 190V223 M518 190V223 M640 223H722" marker-end="url(#arr)"/>
+</g>
+<g fill="#fff" stroke="#395c80" stroke-width="1.5"><rect x="164" y="80" width="55" height="32" rx="6"/><rect x="372" y="80" width="55" height="32" rx="6"/><circle cx="619" cy="223" r="20"/></g>
+<text class="label" x="180" y="102">z⁻¹</text><text class="label" x="388" y="102">z⁻¹</text><text class="label" x="612" y="229">Σ</text><text class="label" x="671" y="209">y[n]</text>
+<circle cx="100" cy="96" r="4" fill="#395c80"/><text class="label" x="78" y="78">x[n]</text><rect x="64" y="156" width="72" height="34" rx="6" fill="#d9ece6" stroke="#36745d"/><text class="label" x="73" y="178">× h₀</text><circle cx="310" cy="96" r="4" fill="#395c80"/><text class="label" x="288" y="78">x[n−1]</text><rect x="274" y="156" width="72" height="34" rx="6" fill="#d9ece6" stroke="#36745d"/><text class="label" x="283" y="178">× h₁</text><circle cx="518" cy="96" r="4" fill="#395c80"/><text class="label" x="496" y="78">x[n−2]</text><rect x="482" y="156" width="72" height="34" rx="6" fill="#d9ece6" stroke="#36745d"/><text class="label" x="491" y="178">× h₂</text>
+<text class="sub" x="31" y="269">每个 z⁻¹ 延迟一个采样周期。三条竖线是抽头支路，Σ 是共享的求和节点。</text></svg>
