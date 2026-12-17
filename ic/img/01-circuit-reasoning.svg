@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 398" role="img" aria-labelledby="t">
+<title id="t">NAND 上拉和下拉网络与共源级工作点</title>
+<rect width="900" height="398" rx="18" fill="#f2f7f9"/>
+<g font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" fill="#173750">
+<text x="32" y="43" font-size="25" font-weight="bold">先找通路，再检查模型</text>
+<text x="40" y="84" font-size="19" font-weight="bold">01  NAND：开关等效示意</text>
+<text x="478" y="84" font-size="19" font-weight="bold">02  NMOS 共源级：直流工作点</text>
+<path d="M450 66v282" stroke="#b9cbd5"/>
+<g stroke="#156981" stroke-width="3" fill="none" stroke-linecap="round">
+<path d="M211 121v14H132v22 M211 135h80v22 M132 181v25h159v-25 M211 206h129 M211 206v23m0 22v27m0 22v20"/>
+<path d="M132 157l-15 21m174-21-15 21m-65 51-15 19m15 30-15 19"/>
+<path d="M656 121v21l-9 7 18 8-18 8 18 8-9 7v22h105 M656 202v21h12v15m0 32v14h-12v36 M656 238v10m0 12v10 M648 234v40m0-21h-82 M668 238h-12m12 32h-12"/>
+<path d="M198 320h26m-22 6h18m-14 6h10 M643 320h26m-22 6h18m-14 6h10"/>
+</g>
+<g fill="#156981"><circle cx="211" cy="135" r="4"/><circle cx="211" cy="206" r="4"/><circle cx="211" cy="266" r="4"/><circle cx="656" cy="202" r="4"/></g>
+<g font-size="16">
+<text x="192" y="116">VDD</text><text x="73" y="168">P(A)</text><text x="307" y="168">P(B)</text>
+<text x="348" y="211">Y</text><text x="231" y="241">N(A)</text><text x="223" y="271">X</text><text x="231" y="290">N(B)</text>
+<text x="186" y="356">GND</text>
+<text x="609" y="116">VDD = 3.3 V</text><text x="677" y="165">R_D = 10 kΩ</text>
+<text x="767" y="207">V_D = 1.3 V</text><text x="479" y="258">V_G = 0.7 V</text>
+<text x="687" y="262">NMOS</text><text x="631" y="356">GND</text>
+<text x="43" y="378">上拉并联，下拉串联；X 不是输出。</text><text x="478" y="378">V_DS ≥ V_OV 才能继续用饱和区模型。</text>
+</g></g></svg>
