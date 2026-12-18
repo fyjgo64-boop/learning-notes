@@ -51,3 +51,5 @@
 ## 数字与模拟 IC
 
 - [CMOS NAND 与共源级：从电路图到验证](ic/01-circuit-reasoning.md)：开关网络、偏置自洽、小信号和版图检查。
+
+- [8086 双字加法：CWD、ADD 和 ADC](assembly/02-8086-multiword-add.md)
