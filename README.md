@@ -53,3 +53,8 @@
 - [CMOS NAND 与共源级：从电路图到验证](ic/01-circuit-reasoning.md)：开关网络、偏置自洽、小信号和版图检查。
 
 - [8086 双字加法：CWD、ADD 和 ADC](assembly/02-8086-multiword-add.md)
+
+
+## 嵌入式固件
+
+- [ClockLink STM32：固件传输、启动与断电恢复](embedded/01-clocklink-stm32-ota.md)
