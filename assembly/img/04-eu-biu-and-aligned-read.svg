@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 370" role="img" aria-labelledby="title">
+<title id="title">EU 与 BIU 的分工及偶地址字的读出</title>
+<defs><marker id="a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto"><path d="M0 0 L9 4.5 L0 9Z" fill="#356186"/></marker></defs>
+<rect width="760" height="370" rx="20" fill="#f4f7fb"/>
+<g font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" fill="#132c47">
+<text x="28" y="38" font-size="23" font-weight="bold">同一条 MOV，内部结果相同，外部搬法不同</text>
+<g stroke="#b0c7dd" fill="#fff"><rect x="25" y="62" width="295" height="91" rx="11"/><rect x="440" y="62" width="295" height="91" rx="11"/><rect x="25" y="185" width="345" height="132" rx="11"/><rect x="390" y="185" width="345" height="132" rx="11"/></g>
+<g font-size="19" font-weight="bold"><text x="45" y="94">执行单元 EU</text><text x="460" y="94">总线接口单元 BIU</text><text x="45" y="216">8086：一次数据读</text><text x="410" y="216">8088：两次数据读</text></g>
+<g font-size="16"><text x="45" y="126">译码 · 运算 · 写 AX / FLAGS</text><text x="460" y="126">预取指令 · 读写内存与端口</text><text x="45" y="253">20004H → 34H　20005H → 12H</text><text x="45" y="284">偶地址起始：两条字节通道同读</text><text x="410" y="253">先读 20004H → 34H</text><text x="410" y="284">再读 20005H → 12H</text><text x="282" y="350" font-size="19" font-weight="bold">两边都得到 AX = 1234H</text></g>
+<path d="M427 108H333" stroke="#356186" stroke-width="2" marker-end="url(#a)"/><text x="342" y="94" font-size="13">指令字节</text>
+</g></svg>
