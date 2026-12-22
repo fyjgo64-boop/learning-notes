@@ -50,6 +50,8 @@
 
 - [FIR 抽头、延迟与乘加](dsp/01-fir-taps.md)：用三抽头滑动平均读懂流图。
 
+- [PSKLab：逐拍卷积与 BPSK 通带混频](dsp/02-psklab-fir-bpsk.md)：真实系数、群延时、载波采样及接收机下一步。
+
 ## 数字与模拟 IC
 
 - [CMOS NAND 与共源级：从电路图到验证](ic/01-circuit-reasoning.md)：开关网络、偏置自洽、小信号和版图检查。
